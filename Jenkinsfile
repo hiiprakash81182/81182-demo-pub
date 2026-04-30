@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Run Hello Python') {
             steps {
-                sh 'python3 hello.py'
+                sh 'python3 hello.py3'
             }
         }
     }
